@@ -33,10 +33,10 @@ API em `http://localhost:8080`; PostgreSQL exposto em `localhost:5432`. Para enc
 O teste de integração usa PostgreSQL real em um container, inicia duas compras ao mesmo tempo e confere que uma ordem foi criada, o estoque chegou a zero e a outra tentativa foi recusada:
 
 ```powershell
-dotnet test
+dotnet test tests/Ecommerce.Api.Tests/Ecommerce.Api.Tests.csproj
 ```
 
-O teste requer Docker Desktop em execução e imagens disponíveis. Para compilar sem rodar o teste, use `dotnet build`.
+O teste requer Docker Desktop em execução e imagens disponíveis. Para compilar sem rodar o teste, use `dotnet build src/Ecommerce.Api/Ecommerce.Api.csproj`; para compilar também o projeto de testes, use `dotnet build tests/Ecommerce.Api.Tests/Ecommerce.Api.Tests.csproj`.
 
 ### Estado técnico e validação
 
