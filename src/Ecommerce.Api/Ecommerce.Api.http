@@ -1,0 +1,19 @@
+@Ecommerce.Api_HostAddress = http://localhost:5275
+
+GET {{Ecommerce.Api_HostAddress}}/health
+Accept: application/json
+
+###
+
+GET {{Ecommerce.Api_HostAddress}}/products
+Accept: application/json
+
+###
+
+POST {{Ecommerce.Api_HostAddress}}/orders
+Content-Type: application/json
+
+{
+  "productId": 1,
+  "quantity": 1
+}
